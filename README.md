@@ -1,6 +1,6 @@
-# X500 Camera Detection
+# Camera Detection
 
-Run object detection, lane segmentation, or Canny edge detection on a Windows webcam. Two optional ROS 2 Humble nodes process an existing X500 camera stream. The Windows preview and ROS nodes run independently.
+Run YOLO object detection, lane segmentation, or Canny edge detection with a built-in laptop camera or USB webcam on Windows. Two optional ROS 2 Humble nodes process images from any compatible camera publisher. The Windows preview and ROS nodes run independently.
 
 ## Try it without a camera
 

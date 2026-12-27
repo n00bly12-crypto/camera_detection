@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""X500 ROS 2 Humble: publish a YOLO preview, like the Canny image node.
+"""Publish a YOLO preview from a ROS 2 Humble camera stream.
 
 In Ubuntu 22.04, with the camera publisher or Gazebo bridge running:
     source /opt/ros/humble/setup.bash
