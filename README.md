@@ -1,5 +1,7 @@
 # Camera Detection
 
+English · [한국어](README.ko.md)
+
 Run YOLO object detection, lane segmentation, or Canny edge detection with a built-in laptop camera or USB webcam on Windows. Two optional ROS 2 Humble nodes process images from any compatible camera publisher. The Windows preview and ROS nodes run independently.
 
 ## Try it without a camera
