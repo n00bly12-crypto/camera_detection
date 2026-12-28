@@ -71,4 +71,4 @@ The public model copies omit machine-specific training paths. Both checkpoints i
 | [ros2](ros2) | Nodes and launchers for processing an existing ROS 2 image stream. |
 | [models](models) and [road_test.jpg](road_test.jpg) | Model checkpoints and the offline test image. |
 
-Related project · [X500 Live Flight Monitor](https://github.com/n00bly12-crypto/x500_flight_monitor)
+Related project · [x500_live](https://github.com/n00bly12-crypto/x500_live)

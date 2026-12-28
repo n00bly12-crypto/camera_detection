@@ -71,4 +71,4 @@ Windows에 등록된 카메라 이름을 보려면 `LIST_CAMERAS.cmd`를 실행�
 | [ros2](ros2) | 기존 ROS 2 영상을 처리하는 노드와 실행 파일 |
 | [models](models), [road_test.jpg](road_test.jpg) | 모델 체크포인트와 오프라인 테스트 이미지 |
 
-관련 프로젝트 · [X500 Live Flight Monitor 한국어 README](https://github.com/n00bly12-crypto/x500_flight_monitor/blob/main/README.ko.md)
+관련 프로젝트 · [x500_live 한국어 README](https://github.com/n00bly12-crypto/x500_live/blob/main/README.ko.md)
