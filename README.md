@@ -6,9 +6,11 @@ Run YOLO object detection, lane segmentation, or Canny edge detection with a bui
 
 **Start here** · [Test without a camera](#try-it-without-a-camera) → [Use a webcam](#use-a-webcam) · [Connect a ROS 2 image publisher](#ros-2-humble)
 
+> Use a Git checkout to run the webcam and ROS tools. The ZIP includes the guides and sample images.
+
 ## Try it without a camera
 
-1. On Windows, install 64-bit Python with the `py` launcher. Download and extract the repository or clone it with Git.
+1. Install 64-bit Python with the Windows `py` launcher. Open the project folder in your Git checkout.
 2. Double-click `SETUP_WINDOWS.cmd` to install dependencies in a local virtual environment. This step requires an internet connection.
 3. Run `TEST_WITHOUT_CAMERA.cmd`. Open `test_results` to see four PNG previews from the included sample image.
 
@@ -58,7 +60,7 @@ The public model copies omit machine-specific training paths. Both checkpoints i
 | Symptom | What to check |
 | --- | --- |
 | Windows preview cannot open the camera | Close other apps using the camera, then run `LIST_CAMERAS.cmd` and choose the intended device. |
-| A launcher reports missing Python packages | Run `SETUP_WINDOWS.cmd` and retry from the same extracted folder. |
+| A launcher reports missing Python packages | Run `SETUP_WINDOWS.cmd` and retry from the same project folder. |
 | A ROS node starts without receiving images | Check that the camera publisher or Gazebo bridge is running and use `ros2 topic hz /camera/image_raw` to check for incoming frames. |
 
 ## Project files

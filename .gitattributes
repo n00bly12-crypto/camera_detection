@@ -4,3 +4,9 @@
 *.sh text eol=lf
 *.pt binary
 *.jpg binary
+
+# Exclude program files from generated ZIP and tar archives.
+*.py export-ignore
+*.cmd export-ignore
+*.sh export-ignore
+*.pt export-ignore

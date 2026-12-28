@@ -1,6 +1,6 @@
 CAMERA DETECTION
 
-Extract the entire Camera_Detection folder to a writable local drive.
+Use a Git checkout on a writable local drive. The ZIP contains guides and sample images.
 Move the folder as a unit. The programs locate both models beside the code.
 The original project folder is not needed. Python and ROS are not bundled.
 
