@@ -1,4 +1,4 @@
-# xytron_vision
+# Xytron Vision
 
 English · [한국어](README.ko.md)
 
