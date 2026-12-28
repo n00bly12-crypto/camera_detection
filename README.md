@@ -4,6 +4,8 @@ English · [한국어](README.ko.md)
 
 Run YOLO object detection, lane segmentation, or Canny edge detection with a built-in laptop camera or USB webcam on Windows. Two optional ROS 2 Humble nodes process images from any compatible camera publisher. The Windows preview and ROS nodes run independently.
 
+**Start here** · [Test without a camera](#try-it-without-a-camera) → [Use a webcam](#use-a-webcam) · [Connect a ROS 2 image publisher](#ros-2-humble)
+
 ## Try it without a camera
 
 1. On Windows, install 64-bit Python with the `py` launcher. Download and extract the repository or clone it with Git.
@@ -11,6 +13,12 @@ Run YOLO object detection, lane segmentation, or Canny edge detection with a bui
 3. Run `TEST_WITHOUT_CAMERA.cmd`. Open `test_results` to see four PNG previews from the included sample image.
 
 The sample exercises the processing pipeline. It does not measure lane detection accuracy.
+
+### Sample output
+
+The offline test creates `combined.png`, `objects.png`, `lanes.png`, and `canny.png` from the included [input image](road_test.jpg). This saved Canny preview uses the same image and the Windows preview thresholds of 80 and 160.
+
+<img src="docs/results/sample-canny.png" width="330" alt="Canny edge preview showing the outlines of a bus and pedestrians from the sample image">
 
 ## Use a webcam
 
@@ -44,5 +52,23 @@ Both nodes preserve the original image header. They issue no flight commands. Se
 - [road_test.jpg](road_test.jpg) is the Ultralytics sample `bus.jpg`.
 
 The public model copies omit machine-specific training paths. Both checkpoints include Ultralytics AGPL-3.0 metadata. See [Ultralytics licensing](https://ultralytics.com/license) for details.
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| Windows preview cannot open the camera | Close other apps using the camera, then run `LIST_CAMERAS.cmd` and choose the intended device. |
+| A launcher reports missing Python packages | Run `SETUP_WINDOWS.cmd` and retry from the same extracted folder. |
+| A ROS node starts without receiving images | Check that the camera publisher or Gazebo bridge is running and use `ros2 topic hz /camera/image_raw` to check for incoming frames. |
+
+## Project files
+
+| Path | Role |
+| --- | --- |
+| [live_detection.py](live_detection.py) | Windows webcam preview and the offline image test. |
+| [camera_sources.py](camera_sources.py) | Camera discovery and device selection. |
+| [LAPTOP](LAPTOP) and [EXTERNAL_WEBCAM](EXTERNAL_WEBCAM) | Windows launchers for built-in and USB cameras. |
+| [ros2](ros2) | Nodes and launchers for processing an existing ROS 2 image stream. |
+| [models](models) and [road_test.jpg](road_test.jpg) | Model checkpoints and the offline test image. |
 
 Related project · [X500 Live Flight Monitor](https://github.com/n00bly12-crypto/x500_flight_monitor)
