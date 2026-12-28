@@ -1,4 +1,4 @@
-# Camera Detection
+# Xytron Vision
 
 [English](README.md) · 한국어
 
